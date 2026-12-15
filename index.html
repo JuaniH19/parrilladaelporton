@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Portón · La Parrillada de Colonia desde 1984</title>
+<meta name="description" content="Parrillada El Portón, en General Flores 333, Colonia del Sacramento. Parrilla a leña, chivitos y vinos desde el 14 de enero de 1984. Carta con precios, horarios y cómo llegar.">
+<meta name="theme-color" content="#a90230">
+<meta property="og:title" content="El Portón · La Parrillada de Colonia">
+<meta property="og:description" content="Familia, fuego y encuentros desde 1984. General Flores 333, Colonia del Sacramento.">
+<meta property="og:image" content="assets/img/compartir.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/icono.png">
+<link rel="preload" href="assets/fuentes/league-gothic-400.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Parrillada El Portón","servesCuisine":["Parrilla","Uruguaya"],"foundingDate":"1984-01-14","telephone":"+59845225318","acceptsReservations":false,"address":{"@type":"PostalAddress","streetAddress":"Gral. Flores 333","addressLocality":"Colonia del Sacramento","postalCode":"70000","addressCountry":"UY"},"geo":{"@type":"GeoCoordinates","latitude":-34.4703631,"longitude":-57.8476243},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"12:00","closes":"15:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"20:00","closes":"23:59"}],"sameAs":["https://www.instagram.com/parrilladaelporton/"]}
+</script>
+<style>
+  @font-face{font-family:'Fira Sans';font-style:italic;font-weight:400;font-display:swap;src:url(assets/fuentes/fira-sans-400i.woff2) format('woff2')}
+  @font-face{font-family:'Fira Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fuentes/fira-sans-400.woff2) format('woff2')}
+  @font-face{font-family:'Fira Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fuentes/fira-sans-500.woff2) format('woff2')}
+  @font-face{font-family:'Fira Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fuentes/fira-sans-700.woff2) format('woff2')}
+  @font-face{font-family:'League Gothic';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fuentes/league-gothic-400.woff2) format('woff2')}
+  /* Colores tomados de la carta, el toldo y los posteos de El Portón */
+  :root{
+    --crema:#f2eee0;
+    --papel:#e5e4e1;
+    --tinta:#1a171c;
+    --tinta-2:#57515a;
+    --bordo:#a90230;
+    --bordo-osc:#7d0526;
+    --verde:#48634a;
+    --amarillo:#f0ecc4;
+    --titulo:'League Gothic','Arial Narrow',Impact,sans-serif;
+    --texto:'Fira Sans',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:68px}
+  body{font-family:var(--texto);color:var(--tinta);background:var(--crema);line-height:1.6;font-size:1.0625rem;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  ul{list-style:none}
+  .wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+  h2{font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,8.5vw,7rem);line-height:.92;color:var(--bordo);text-wrap:balance}
+  .s{padding:clamp(4.5rem,10vw,8rem) 0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.6rem 1.5rem;border:2px solid currentColor;font-weight:500;text-decoration:none;background:none;color:inherit;font-family:inherit;font-size:1rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .btn:hover{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  .btn.lleno{background:var(--bordo);border-color:var(--bordo);color:#fff}
+  .btn.lleno:hover{background:var(--bordo-osc);border-color:var(--bordo-osc)}
+  :focus-visible{outline:3px solid var(--bordo);outline-offset:3px}
+  .hero :focus-visible,.llegar :focus-visible,footer :focus-visible,.nav :focus-visible{outline-color:#fff}
+
+  /* Navegación */
+  .nav{position:fixed;inset:0 0 auto;z-index:20;color:#fff;transition:background .3s}
+  .nav.fija,.nav.abierta{background:var(--bordo)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .nav .marca img{width:140px;opacity:0;transition:opacity .3s}
+  .nav.fija .marca img,.nav.abierta .marca img{opacity:1}
+  .nav ul{display:flex;gap:2rem}
+  .nav li a{text-decoration:none;font-weight:500;padding:.7rem 0;border-bottom:2px solid transparent}
+  .nav li a:hover{border-color:currentColor}
+  .nav .marca{margin-right:auto}
+  .nav .wrap{gap:2rem}
+  .langs{display:flex;gap:.2rem}
+  .langs button{display:flex;align-items:center;gap:.4rem;min-width:44px;min-height:44px;justify-content:center;padding:0 .5rem;background:none;border:0;border-bottom:3px solid transparent;color:#fff;font:500 .95rem var(--texto);cursor:pointer}
+  .langs svg{width:27px;height:18px;flex:none;display:block}
+  .langs button:hover,.langs button[aria-pressed=true]{border-color:#fff}
+  .burger{display:none;width:48px;height:48px;margin-right:-12px;background:none;border:0;color:#fff;cursor:pointer}
+  .burger svg{display:block;margin:auto}
+
+  /* Inicio */
+  .hero{position:relative;height:100vh;height:100svh;min-height:560px;display:grid;place-items:center;overflow:hidden;background:var(--tinta);color:#fff;text-align:center}
+  .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:rgba(18,12,14,.56)}
+  .hero-in{position:relative;z-index:1;width:min(620px,100% - 2.5rem)}
+  .hero-in img{width:100%}
+  .hero-in .lema{font-size:clamp(1.15rem,2.6vw,1.5rem);font-weight:700;margin-top:1.6rem}
+  .hero-in .fecha{margin-top:.2rem}
+  .acciones{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:2.2rem}
+  .hero .btn:not(.lleno):hover{background:#fff;border-color:#fff;color:var(--tinta)}
+  .pausa{position:absolute;right:1.25rem;bottom:1.25rem;z-index:2;width:48px;height:48px;border:2px solid rgba(255,255,255,.7);border-radius:50%;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+  .pausa:hover{background:#fff;color:var(--tinta)}
+  .pausa .play{display:none}
+  .pausa.quieto .play{display:block}
+  .pausa.quieto .stop{display:none}
+
+  /* Franja de horarios */
+  .franja{background:var(--bordo);color:#fff}
+  .franja .wrap{display:grid;grid-template-columns:1.3fr 1.3fr 1fr 1.2fr;gap:2rem;padding:1.8rem 0}
+  .franja strong{display:block;font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:1.65rem;line-height:1.1;margin-bottom:.2rem}
+  .franja .luz{display:inline-block;width:.55em;height:.55em;border-radius:50%;border:2px solid #fff;margin-right:.4em;vertical-align:.08em}
+  .franja .abierto .luz{background:#fff}
+
+  /* Historia */
+  .historia .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(2.5rem,7vw,6rem);align-items:center}
+  .historia .cara{width:100%;max-width:440px;margin:auto}
+  .historia p{max-width:56ch}
+  .historia h2+p{margin-top:1.8rem;font-size:1.25rem;line-height:1.5}
+  .historia p+p{margin-top:1rem}
+  blockquote{margin-top:2rem;border-top:2px solid var(--tinta);padding-top:1.2rem}
+  blockquote p{font-size:1.35rem;line-height:1.4;font-weight:500}
+  blockquote cite{display:block;font-style:normal;font-size:.95rem;color:var(--tinta-2);margin-top:.6rem}
+
+  /* La casa */
+  .casa{background:var(--tinta);color:#fff}
+  .casa h2{color:#fff}
+  .casa .intro{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 4rem;align-items:end;margin-bottom:3rem}
+  .casa .intro p{max-width:52ch;color:#ddd7d2}
+  .fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem .8rem}
+  .fotos figure{display:flex;flex-direction:column}
+  .fotos img{width:100%;aspect-ratio:3/4;object-fit:cover}
+  .fotos .ancha{grid-column:span 2}
+  .fotos .ancha .marco{flex:1;position:relative}
+  .fotos .ancha img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+  .fotos figcaption{font-size:.98rem;color:#ddd7d2;margin-top:.6rem}
+
+  /* La gente */
+  .gente{background:var(--amarillo)}
+  .gente .wrap{display:grid;grid-template-columns:7fr 4fr;gap:clamp(2.5rem,6vw,5rem);align-items:end}
+  .gente figcaption{margin-top:1.4rem;max-width:46ch}
+  .gente figcaption strong{display:block;font-family:var(--titulo);font-weight:400;text-transform:uppercase;color:var(--bordo);font-size:2.1rem;line-height:1.05;margin-bottom:.3rem}
+
+  /* Carta */
+  .carta{background:var(--papel)}
+  .carta .cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem 3rem}
+  .carta .cab p{max-width:46ch}
+  .barra{position:sticky;top:68px;z-index:5;background:var(--papel);margin-top:2.2rem;border-bottom:2px solid var(--tinta);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+  .tabs{display:flex;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:none;font-family:var(--titulo);text-transform:uppercase;font-size:1.55rem;line-height:1;min-height:56px;padding:0 1.8rem 0 0;background:none;border:0;color:var(--tinta);cursor:pointer}
+  .tabs button:hover,.tabs button[aria-selected=true]{color:var(--bordo)}
+  .tabs button[aria-selected=true]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+  .tabs button:focus-visible{outline-offset:-3px}
+  .filtro{flex:none;display:flex;align-items:center;gap:.55rem;min-height:48px;cursor:pointer;font-weight:500}
+  .filtro input{width:20px;height:20px;accent-color:var(--bordo)}
+  .cols{columns:2;column-gap:4.5rem;padding-top:2.5rem}
+  .grupo{margin-bottom:2.8rem;break-inside:avoid}
+  .grupo h3{font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:2.3rem;line-height:1;color:var(--bordo);margin-bottom:.8rem;break-after:avoid}
+  .grupo.destacado{border:2px solid var(--bordo);padding:1.4rem 1.4rem .8rem}
+  .medidas{display:flex;justify-content:flex-end;gap:.5rem;font-size:.88rem;font-style:italic;margin-top:-.5rem}
+  .medidas span{width:4.1rem;text-align:right}
+  .item{padding:.42rem 0;break-inside:avoid}
+  .fila{display:flex;align-items:baseline;gap:.5rem}
+  .fila h4{font-size:1.05rem;font-weight:700;line-height:1.3}
+  .fila i{flex:1;min-width:1rem;border-bottom:1px solid #8f8a8c}
+  .pr{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .medidas~ul .pr{width:4.1rem;text-align:right}
+  .pr.vacio{font-weight:400;color:var(--tinta-2)}
+  .item p{font-size:.95rem;line-height:1.4;max-width:44ch}
+  .item .tr{color:var(--bordo);font-style:italic}
+  .cel{display:inline-grid;place-items:center;width:1.65rem;height:1.65rem;border:1.5px solid var(--tinta);border-radius:50%;font-size:.68rem;font-weight:700;vertical-align:.1em;margin-left:.15rem}
+  .nota,.aviso{font-size:.98rem}
+  .nota{margin-top:.7rem;font-weight:500}
+  .aviso{border-top:1px solid #8f8a8c;padding-top:1.2rem;max-width:78ch}
+  .solo-sg .item:not(.sg),.grupo.vacia,.panel[hidden],.sin-sg{display:none}
+  .sin-sg{padding:1rem 0 2.5rem}
+  .solo-sg .panel.sin .sin-sg{display:block}
+  .carta .pie{margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:1.2rem 2rem;align-items:center}
+  .carta .pie p{font-size:.98rem;color:var(--tinta-2)}
+
+  /* Opiniones */
+  .opiniones .wrap{display:grid;grid-template-columns:4fr 8fr;gap:clamp(2.5rem,6vw,5rem)}
+  .nota-g{font-family:var(--titulo);font-size:clamp(7rem,16vw,12rem);line-height:.8;color:var(--bordo)}
+  .opiniones .fuente{margin-top:1.4rem}
+  .opiniones ul{margin-top:2rem}
+  .opiniones li{padding:1.5rem 0;border-top:2px solid var(--tinta)}
+  .opiniones li p{font-size:1.3rem;line-height:1.45;max-width:54ch}
+  .opiniones li span{display:block;margin-top:.5rem;color:var(--tinta-2)}
+
+  /* Cómo llegar */
+  .llegar{background:var(--verde);color:#fff}
+  .llegar h2{color:var(--crema)}
+  .llegar .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,5vw,4.5rem);margin-top:2.8rem}
+  .llegar iframe{width:100%;height:100%;min-height:440px;border:0;display:block;background:#dfe3d6}
+  .llegar .dir{font-family:var(--titulo);text-transform:uppercase;font-size:2.6rem;line-height:1.02}
+  .llegar .acciones{justify-content:flex-start;margin-top:1.4rem}
+  .llegar .btn:hover{background:#fff;color:var(--tinta);border-color:#fff}
+  .horas{margin-top:2rem;width:100%;border-collapse:collapse}
+  .horas th,.horas td{padding:.6rem 0;border-top:1px solid rgba(255,255,255,.4);text-align:left;vertical-align:top;font-weight:400}
+  .horas th{font-weight:700;padding-right:1rem}
+  .horas td{text-align:right;font-variant-numeric:tabular-nums}
+  .tramos{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 3rem;margin-top:3.5rem}
+  .tramos h3{font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1.1;margin-bottom:.4rem}
+  .colonia{margin-top:3.5rem;border-top:2px solid var(--crema);padding-top:2rem;display:grid;grid-template-columns:5fr 7fr;gap:1rem clamp(2rem,5vw,4.5rem)}
+  .colonia h3{font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:clamp(2.2rem,4vw,3rem);line-height:1;color:var(--crema)}
+  .colonia p{max-width:62ch}
+  .colonia p+p{margin-top:.9rem}
+
+  footer{background:var(--tinta);color:#d9d3ce;padding:3.5rem 0 2.5rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.5rem 2.5rem}
+  footer img{width:190px}
+  footer a{text-underline-offset:4px}
+  footer a:hover{color:#fff}
+  footer .enlaces{display:flex;gap:1.5rem}
+  footer .creditos{margin-top:2.2rem;padding-top:1.5rem;border-top:1px solid #4a454c;font-size:.95rem}
+
+  @media (max-width:960px){
+    .franja .wrap{grid-template-columns:1fr 1fr}
+    .cols{columns:1;max-width:640px}
+    .barra{flex-direction:column;align-items:stretch;gap:0}
+    .filtro{border-top:1px solid #b9b5b2}
+    .tramos{grid-template-columns:1fr}
+  }
+
+  @media (max-width:900px){
+    .nav .wrap{gap:.5rem}
+    .burger{display:block}
+    .nav ul{position:fixed;inset:68px 0 0;height:calc(100dvh - 68px);background:var(--bordo);flex-direction:column;gap:.5rem;padding:2rem 1.25rem;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+    .nav.abierta ul{visibility:visible;opacity:1}
+    .nav li a{display:block;font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:2.6rem;line-height:1.1}
+  }
+  @media (max-width:760px){
+    .historia .wrap,.gente .wrap,.opiniones .wrap,.llegar .grid,.colonia,.casa .intro{grid-template-columns:minmax(0,1fr)}
+    .historia .cara{max-width:270px;margin:0}
+    .fotos{grid-template-columns:1fr 1fr}
+    .fotos .ancha .marco{aspect-ratio:4/3}
+    .gente .alberto{max-width:270px}
+    .llegar iframe{min-height:360px}
+  }
+  @media (max-width:360px){.nav .marca img{width:96px}}
+  @media (max-width:420px){.franja .wrap{grid-template-columns:1fr;gap:1.1rem}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Principal">
+  <div class="wrap">
+    <a href="#inicio" class="marca" aria-label="El Portón, inicio"><img src="assets/img/logo-blanco.svg" alt="" width="206" height="68"></a>
+    <ul id="menu">
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#casa">La casa</a></li>
+      <li><a href="#carta">Carta</a></li>
+      <li><a href="#opiniones">Opiniones</a></li>
+      <li><a href="#llegar">Cómo llegar</a></li>
+    </ul>
+    <div class="langs" id="langs" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="es" aria-pressed="true" aria-label="Español" title="Español"><svg viewBox="0 0 27 18" aria-hidden="true"><path fill="#fff" d="M0 0h27v18H0z"/><path fill="#0038a8" d="M0 2h27v2H0zM0 6h27v2H0zM0 10h27v2H0zM0 14h27v2H0z"/><path fill="#fff" d="M0 0h13v10H0z"/><path stroke="#e8a900" stroke-width=".9" d="M6.5 1.2v7.6M2.7 5h7.6M3.8 2.3l5.4 5.4M9.2 2.3L3.8 7.7"/><circle cx="6.5" cy="5" r="2.1" fill="#fcd116"/></svg></button>
+      <button type="button" data-lang="pt" aria-pressed="false" aria-label="Português" title="Português"><svg viewBox="0 0 27 18" aria-hidden="true"><path fill="#009c3b" d="M0 0h27v18H0z"/><path fill="#ffdf00" d="M13.5 1.8L25 9l-11.5 7.2L2 9z"/><circle cx="13.5" cy="9" r="4.3" fill="#002776"/><path d="M9.3 8.1c2.9-.5 5.9.2 8.2 2.2" stroke="#fff" stroke-width=".8" fill="none"/></svg></button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English" title="English"><svg viewBox="0 0 27 18" aria-hidden="true"><path fill="#fff" d="M0 0h27v18H0z"/><path stroke="#b22234" stroke-width="1.385" d="M0 .69h27M0 3.46h27M0 6.23h27M0 9h27M0 11.77h27M0 14.54h27M0 17.31h27"/><path fill="#3c3b6e" d="M0 0h12v9.69H0z"/><g fill="#fff"><circle cx="1.3" cy="1.2" r=".5"/><circle cx="3.6500000000000004" cy="1.2" r=".5"/><circle cx="6" cy="1.2" r=".5"/><circle cx="8.350000000000001" cy="1.2" r=".5"/><circle cx="10.700000000000001" cy="1.2" r=".5"/><circle cx="1.3" cy="3.2" r=".5"/><circle cx="3.6500000000000004" cy="3.2" r=".5"/><circle cx="6" cy="3.2" r=".5"/><circle cx="8.350000000000001" cy="3.2" r=".5"/><circle cx="10.700000000000001" cy="3.2" r=".5"/><circle cx="1.3" cy="5.2" r=".5"/><circle cx="3.6500000000000004" cy="5.2" r=".5"/><circle cx="6" cy="5.2" r=".5"/><circle cx="8.350000000000001" cy="5.2" r=".5"/><circle cx="10.700000000000001" cy="5.2" r=".5"/><circle cx="1.3" cy="7.2" r=".5"/><circle cx="3.6500000000000004" cy="7.2" r=".5"/><circle cx="6" cy="7.2" r=".5"/><circle cx="8.350000000000001" cy="7.2" r=".5"/><circle cx="10.700000000000001" cy="7.2" r=".5"/><circle cx="1.3" cy="9.2" r=".5"/><circle cx="3.6500000000000004" cy="9.2" r=".5"/><circle cx="6" cy="9.2" r=".5"/><circle cx="8.350000000000001" cy="9.2" r=".5"/><circle cx="10.700000000000001" cy="9.2" r=".5"/></g></svg></button>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><svg width="26" height="18" viewBox="0 0 26 18" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M0 2h26M0 9h26M0 16h26"/></svg></button>
+  </div>
+</nav>
+
+<!-- Escritorio: tres tomas verticales en paralelo. Celular: una sola. Montaje hecho con los reels de @parrilladaelporton -->
+<header class="hero" id="inicio">
+  <video id="video" muted loop playsinline aria-hidden="true"></video>
+  <div class="hero-in">
+    <h1><img src="assets/img/logo-blanco.svg" alt="Parrillada El Portón" width="206" height="68"></h1>
+    <p class="lema">La Parrillada de Colonia</p>
+    <p class="fecha">Desde el 14 de enero de 1984</p>
+    <div class="acciones">
+      <a class="btn lleno" href="#carta">Ver la carta</a>
+      <a class="btn" href="#llegar">Cómo llegar</a>
+    </div>
+  </div>
+  <button class="pausa" id="pausa" type="button" aria-label="Pausar video"><svg class="stop" width="14" height="16" fill="currentColor" aria-hidden="true"><path d="M0 0h5v16H0zM9 0h5v16H9z"/></svg><svg class="play" width="16" height="18" fill="currentColor" aria-hidden="true"><path d="M2 0l14 9L2 18z"/></svg></button>
+</header>
+
+<div class="franja">
+  <div class="wrap">
+    <div id="estado"><strong>Lunes</strong>Cerrado</div>
+    <div><strong>Martes a sábado</strong>12 a 15:30 y 20 a 0:00</div>
+    <div><strong>Domingo</strong>12 a 15:30</div>
+    <div><strong>No hacemos reservas</strong>Vení directo</div>
+  </div>
+</div>
+
+<main>
+<section class="s historia" id="historia">
+  <div class="wrap">
+    <img class="cara" src="assets/img/cara.svg" width="282" height="380" alt="Dibujo emblema de El Portón: una cara con la frente llena de palabras escritas a mano, como familia, amigos, fuego, recuerdos, trabajo e historias">
+    <div>
+      <h2>El Negro y Ethel abrieron una parrilla</h2>
+      <p>Fue el 14 de enero de 1984, en Colonia del Sacramento. Más de cuarenta años después el fuego sigue prendido y la familia Martínez sigue atendiendo.</p>
+      <p>Familia, amigos, fuego, recuerdos, trabajo, historias: lo que pasó en el medio está escrito en la frente de este dibujo. Es el que vas a ver en la carta, en las remeras del equipo y en la etiqueta del vino de la casa.</p>
+      <blockquote>
+        <p>“Hoy somos mucho más que una parrilla. Somos familia. Somos amigos y somos muchas historias.”</p>
+        <cite>El Portón, al cumplir 41 años</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="s casa" id="casa">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Leña, brasas y una mesa afuera</h2>
+      <p>La parrilla está a la vista, con la leña apilada abajo. Adentro hay salón, estufa y un mural de colores sobre la barra. Afuera, mesas bajo los plátanos de la avenida General Flores.</p>
+    </div>
+    <div class="fotos">
+      <figure class="ancha"><div class="marco"><img src="assets/img/parrillero.webp" style="object-position:50% 78%" loading="lazy" width="720" height="1280" alt="El parrillero sirve un plato frente a la parrilla a leña"></div><figcaption>La parrilla, a la vista de todos</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/asado.webp" loading="lazy" width="720" height="940" alt="Asado de tira en un plato con puré"></div><figcaption>Asado de tira</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/provoleta.webp" loading="lazy" width="720" height="940" alt="Provolone con cherry y aceitunas en sartén de hierro"></div><figcaption>Provolone El Portón</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/patio.webp" loading="lazy" width="720" height="1280" alt="Mesas al aire libre bajo la pérgola, junto a un plátano"></div><figcaption>Las mesas de afuera</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/vino.webp" style="object-position:50% 60%" loading="lazy" width="720" height="1280" alt="Una botella de vino en manos de un mozo con la remera de El Portón"></div><figcaption>Vinos de Los Cerros de San Juan</figcaption></figure>
+      <figure class="ancha"><div class="marco"><img src="assets/img/mural.webp" style="object-position:50% 3%" loading="lazy" width="720" height="1280" alt="Mural en arco con franjas de colores y dibujos sobre la barra"></div><figcaption>El mural sobre la barra</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/salmon.webp" style="object-position:100% 50%" loading="lazy" width="720" height="940" alt="Salmón a la parrilla con limón y una copa de vino"></div><figcaption>Salmón a la parrilla</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/postre.webp" loading="lazy" width="720" height="1280" alt="Postre con dulce de leche y un enrejado de caramelo"></div><figcaption>Siempre hay lugar para el postre</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/bandera.webp" loading="lazy" width="720" height="1280" style="object-position:50% 100%" alt="Dos cuadros que juntos forman una bandera uruguaya"></div><figcaption>La bandera, en dos cuadros</figcaption></figure>
+      <figure><div class="marco"><img src="assets/img/estufa.webp" loading="lazy" width="720" height="1280" alt="Estufa a leña encendida en el salón"></div><figcaption>La estufa, para el invierno</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="s gente" aria-label="La gente de El Portón">
+  <div class="wrap">
+    <figure>
+      <img src="assets/img/familia-42.webp" loading="lazy" width="1200" height="830" alt="Dibujo a tinta de toda la familia de El Portón junto a un 42 gigante, una botella de vino y una copa. Dice: años de familia, fuego y encuentros">
+      <figcaption><strong>42 años, todos en la foto</strong>El dibujo con el que la casa festejó su aniversario el 14 de enero de 2026.</figcaption>
+    </figure>
+    <figure class="alberto">
+      <img src="assets/img/alberto.webp" loading="lazy" width="700" height="712" alt="Dibujo a tinta de Alberto, de gorro y delantal, con pinche y cuchillo cruzados">
+      <figcaption><strong>Alberto, parrillero</strong>Así lo saludó la casa en su cumpleaños.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="s carta" id="carta">
+  <div class="wrap">
+    <div class="cab">
+      <h2>La carta</h2>
+      <p>Completa y con precios en pesos uruguayos. Los platos con <span class="cel">SG</span> son aptos para celíacos.</p>
+    </div>
+    <div class="barra">
+      <div class="tabs" role="tablist" aria-label="Secciones de la carta">
+        <button type="button" role="tab" id="tab-parrilla" aria-controls="panel-parrilla" aria-selected="true">Parrilla</button>
+        <button type="button" role="tab" id="tab-minutas" aria-controls="panel-minutas" aria-selected="false" tabindex="-1">Minutas y pastas</button>
+        <button type="button" role="tab" id="tab-entradas" aria-controls="panel-entradas" aria-selected="false" tabindex="-1">Entradas y ensaladas</button>
+        <button type="button" role="tab" id="tab-postres" aria-controls="panel-postres" aria-selected="false" tabindex="-1">Postres y café</button>
+        <button type="button" role="tab" id="tab-bebidas" aria-controls="panel-bebidas" aria-selected="false" tabindex="-1">Bebidas</button>
+      </div>
+      <label class="filtro"><input type="checkbox" id="sg"> Solo aptos para celíacos</label>
+    </div>
+    <div id="paneles">
+    <div class="panel" role="tabpanel" id="panel-parrilla" aria-labelledby="tab-parrilla">
+      <div class="cols">
+        <section class="grupo">
+          <h3>Entradas a la parrilla</h3>
+          <div class="medidas"><span>½ porción</span><span></span></div>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Chorizo <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 280</span></div><p class="tr" data-en="Sausage" data-pt="Linguiça" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Morcilla <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 280</span></div><p class="tr" data-en="Blood sausage" data-pt="Morcela" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Mollejas <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 480</span><span class="pr">$ 570</span></div><p class="tr" data-en="Sweetbread" data-pt="Molejas (timo bovino)" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Provolone <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 450</span></div><p class="tr" data-en="Provolone cheese" data-pt="Queijo provolone na brasa" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Provolone El Portón <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 550</span></div><p class="tr" data-en="“El Portón” provolone" data-pt="Provolone da casa" hidden></p><p>Rúcula, cherry, aceitunas</p></li>
+            <li class="item sg"><div class="fila"><h4>Morrón <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 330</span></div><p class="tr" data-en="Sweet pepper" data-pt="Pimentão" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Chori al pan con fritas</h4><i></i><span class="pr vacio"></span><span class="pr">$ 450</span></div><p class="tr" data-en="Sausage with bread and fries" data-pt="Linguiça no pão com batata frita" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Carne vacuna</h3>
+          <div class="medidas"><span>250 g</span><span>350 g</span></div>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Asado de tira <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 560</span><span class="pr">$ 660</span></div><p class="tr" data-en="Short ribs" data-pt="Costela bovina em tiras" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Asado corte inglés con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 850</span></div><p class="tr" data-en="English short ribs with side dish" data-pt="Costela em corte inglês com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Tapa de vacío con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 900</span></div><p class="tr" data-en="Flank steak with side dish" data-pt="Capa de fraldinha com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Entrecot con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 800</span><span class="pr">$ 980</span></div><p class="tr" data-en="Fillet steak with side dish" data-pt="Entrecôte com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Picaña con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 900</span></div><p class="tr" data-en="Picanha with side dish" data-pt="Picanha com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Baby beef con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 980</span></div><p class="tr" data-en="Baby beef with side dish" data-pt="Baby beef com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Lomo con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 900</span><span class="pr">$ 1050</span></div><p class="tr" data-en="Tenderloin with side dish" data-pt="Filé mignon com acompanhamento" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo destacado">
+          <h3>Para dos</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Parrillada para dos <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 2500</span></div><p class="tr" data-en="Barbecue for two" data-pt="Churrasco para dois" hidden></p><p>Chorizo, morcilla, secreto ibérico, asado, pamplona de pollo, frita o mixta</p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Cordero, 400 g</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Cordero con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 1200</span></div><p class="tr" data-en="Lamb with side dish" data-pt="Cordeiro com acompanhamento" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Pollo</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Suprema o muslo a las brasas con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Grilled chicken with side dish" data-pt="Peito ou coxa de frango na brasa com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Pollo al jamón con guarnición</h4><i></i><span class="pr">$ 720</span></div><p class="tr" data-en="Chicken with ham, with side dish" data-pt="Frango com presunto e acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Pamplona de pollo con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 670</span></div><p class="tr" data-en="Chicken pamplona with side dish · Stuffed with ham, smoked bacon and peppers" data-pt="Pamplona de frango com acompanhamento · Recheada com presunto, bacon e pimentão" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Cerdo</h3>
+          <div class="medidas"><span>250 g</span><span>350 g</span></div>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Secreto ibérico con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 650</span><span class="pr">$ 800</span></div><p class="tr" data-en="Pork flank steak with side dish" data-pt="Secreto ibérico (corte suíno) com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Secreto ibérico a la pizza con guarnición</h4><i></i><span class="pr">$ 750</span><span class="pr">$ 900</span></div><p class="tr" data-en="Pork flank steak with tomato sauce and mozzarella, with side dish" data-pt="Secreto ibérico (corte suíno) com molho de tomate e mussarela, com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Pamplona de cerdo con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr vacio"></span><span class="pr">$ 670</span></div><p class="tr" data-en="Pork pamplona with side dish · Stuffed with ham, smoked bacon and peppers" data-pt="Pamplona de porco com acompanhamento · Recheada com presunto, bacon e pimentão" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Pescado, 350 g</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Pescado a la parrilla con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 800</span></div><p class="tr" data-en="Grilled fish with side dish" data-pt="Peixe na brasa com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Salmón rosado con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 1150</span></div><p class="tr" data-en="Pink salmon with side dish" data-pt="Salmão com acompanhamento" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Salsas para carnes</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Mostaza / Pimienta / Champignon</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Mustard / Pepper / Mushroom" data-pt="Mostarda / Pimenta / Champignon" hidden></p></li>
+          </ul>
+        </section>
+      </div>
+      <p class="aviso">Guarniciones incluidas: papas fritas, papas rústicas, puré, puré de calabaza, rusa, papa al natural, arroz o ensalada mixta. El Portón recomienda comer las carnes jugosas o a punto para poder disfrutarlas.</p>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-minutas" aria-labelledby="tab-minutas" hidden>
+      <div class="cols">
+        <section class="grupo">
+          <h3>Minutas</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Chivito al pan</h4><i></i><span class="pr">$ 900</span></div><p class="tr" data-en="Chivito sandwich" data-pt="Chivito no pão (sanduíche uruguaio de carne)" hidden></p><p>Churrasco vacuno, panceta, jamón, muzzarella, mayonesa, lechuga, tomate y huevo duro</p></li>
+            <li class="item"><div class="fila"><h4>Chivito El Portón</h4><i></i><span class="pr">$ 800</span></div><p class="tr" data-en="Chivito “El Portón”" data-pt="Chivito da casa, no prato" hidden></p><p>Churrasco vacuno, panceta, mozzarella, huevo frito, papas fritas, rusa, lechuga, tomate, jamón y aceitunas</p></li>
+            <li class="item"><div class="fila"><h4>Chivito El Portón para dos</h4><i></i><span class="pr">$ 1600</span></div><p class="tr" data-en="Chivito “El Portón” for two" data-pt="Chivito da casa para dois" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Milanesa con guarnición</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Breaded meat with side dish" data-pt="Bife à milanesa com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Milanesa a caballo con guarnición</h4><i></i><span class="pr">$ 820</span></div><p class="tr" data-en="Breaded meat with fried egg, with side dish" data-pt="Bife à milanesa com ovo frito e acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Milanesa napolitana con guarnición</h4><i></i><span class="pr">$ 850</span></div><p class="tr" data-en="Breaded meat with tomato sauce and mozzarella, with side dish" data-pt="Bife à parmegiana com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Milanesa de merluza con guarnición</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Breaded hake with side dish" data-pt="Merluza à milanesa com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Milanesa de pollo con guarnición</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Breaded chicken with side dish" data-pt="Frango à milanesa com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Milanesa de soja con guarnición</h4><i></i><span class="pr">$ 650</span></div><p class="tr" data-en="Breaded soy with side dish" data-pt="Milanesa de soja com acompanhamento" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Huevo frito <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 40</span></div><p class="tr" data-en="Fried egg" data-pt="Ovo frito" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Pastas</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Tallarines</h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Spaghetti" data-pt="Talharim" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Ravioles</h4><i></i><span class="pr">$ 470</span></div><p class="tr" data-en="Ravioli" data-pt="Ravióli" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Sorrentinos</h4><i></i><span class="pr">$ 520</span></div><p class="tr" data-en="Sorrentini" data-pt="Sorrentinos (massa recheada redonda)" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Raviolones</h4><i></i><span class="pr">$ 520</span></div><p class="tr" data-en="Large ravioli" data-pt="Ravióli grande" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Canelones de verdura</h4><i></i><span class="pr">$ 520</span></div><p class="tr" data-en="Vegetable cannelloni" data-pt="Canelone de verduras" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Canelones de choclo y jamón</h4><i></i><span class="pr">$ 520</span></div><p class="tr" data-en="Corn and ham cannelloni" data-pt="Canelone de milho e presunto" hidden></p></li>
+          </ul>
+          <p class="nota">Ñoquis todos los 29 de cada mes. Incluyen salsa fileto, de tomate, tuco de carne o salsa blanca.</p>
+        </section>
+        <section class="grupo">
+          <h3>Otras salsas</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Rosa</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Rosée" data-pt="Molho rosé" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Pesto</h4><i></i><span class="pr">$ 150</span></div></li>
+            <li class="item"><div class="fila"><h4>Carusso</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Caruso" data-pt="Molho Caruso" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Crema de espinacas</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Spinach cream" data-pt="Creme de espinafre" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Cuatro quesos</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Four cheese" data-pt="Quatro queijos" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Cherry, rúcula y parmesano</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Cherry tomato, arugula and parmesan" data-pt="Tomate-cereja, rúcula e parmesão" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Menú infantil</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Nuggets de pollo con guarnición</h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Chicken nuggets with side dish" data-pt="Nuggets de frango com acompanhamento" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Pasta con salsa</h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Pasta with sauce" data-pt="Massa com molho" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Churrasquito con guarnición <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Grilled steak with side dish" data-pt="Bifinho na brasa com acompanhamento" hidden></p></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-entradas" aria-labelledby="tab-entradas" hidden>
+      <div class="cols">
+        <section class="grupo">
+          <h3>Entradas</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Ensalada caprese</h4><i></i><span class="pr">$ 580</span></div><p class="tr" data-en="Caprese salad" data-pt="Salada caprese" hidden></p><p>Mozzarella, tomate, aceitunas, albahaca</p></li>
+            <li class="item"><div class="fila"><h4>Ensalada ibérica</h4><i></i><span class="pr">$ 580</span></div><p class="tr" data-en="Iberian salad" data-pt="Salada ibérica" hidden></p><p>Parmesano, cherry, jamón crudo, hojas verdes</p></li>
+            <li class="item"><div class="fila"><h4>Jamón crudo con palmitos y salsa golf</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Cured ham with hearts of palm and golf sauce" data-pt="Presunto cru com palmito e molho golf" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Rabas</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Squid rings" data-pt="Anéis de lula" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Ensaladas</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Lechuga y tomate <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 380</span></div><p class="tr" data-en="Lettuce and tomato" data-pt="Alface e tomate" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Ensalada 3 ingredientes <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 410</span></div><p class="tr" data-en="3-ingredient salad" data-pt="Salada com 3 ingredientes" hidden></p><p>Lechuga, tomate, zanahoria, cebolla, remolacha, repollo, pepino, huevo</p></li>
+            <li class="item sg"><div class="fila"><h4>Rúcula 3 ingredientes <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Arugula, 3 ingredients" data-pt="Rúcula com 3 ingredientes" hidden></p><p>Lechuga, tomate, zanahoria, cebolla, remolacha, repollo, pepino, huevo</p></li>
+            <li class="item sg"><div class="fila"><h4>Rúcula y parmesano <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Arugula and parmesan" data-pt="Rúcula e parmesão" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Rúcula, cherry y parmesano <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 480</span></div><p class="tr" data-en="Arugula, cherry tomato and parmesan" data-pt="Rúcula, tomate-cereja e parmesão" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Arroz o papa al natural <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 280</span></div><p class="tr" data-en="Rice or boiled potato" data-pt="Arroz ou batata cozida" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Rusa <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 380</span></div><p class="tr" data-en="“Rusa” · Boiled potato, carrots, peas and mayonnaise" data-pt="Salada russa · Batata, cenoura, ervilha e maionese" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Completa El Portón <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 580</span></div><p class="tr" data-en="“El Portón” complete salad" data-pt="Salada completa da casa" hidden></p><p>Lechuga, tomate, cebolla, arroz, papa, huevo, remolacha, zanahoria, repollo, pepino</p></li>
+            <li class="item sg"><div class="fila"><h4>Hojas verdes <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 500</span></div><p class="tr" data-en="Green leaves" data-pt="Folhas verdes" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Caprese</h4><i></i><span class="pr">$ 580</span></div><p class="tr" data-en="Caprese salad" data-pt="Salada caprese" hidden></p><p>Mozzarella, tomate, olivas, albahaca</p></li>
+            <li class="item sg"><div class="fila"><h4>De pollo <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Chicken" data-pt="De frango" hidden></p><p>Pollo, palmitos, lechuga, tomate, morrón, mayonesa</p></li>
+            <li class="item sg"><div class="fila"><h4>De atún <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Tuna" data-pt="De atum" hidden></p><p>Hojas verdes, tomates cherry, huevo, lomitos de atún, aceitunas</p></li>
+            <li class="item"><div class="fila"><h4>De cous cous</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Couscous" data-pt="De cuscuz marroquino" hidden></p><p>Vegetales asados, hojas verdes, cherry, queso azul y frutos secos</p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Acompañamientos</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Papas fritas <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="French fries" data-pt="Batata frita" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Papas rústicas</h4><i></i><span class="pr">$ 420</span></div><p class="tr" data-en="Potato wedges" data-pt="Batata rústica" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Puré de papa o calabaza</h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Mashed potato or pumpkin" data-pt="Purê de batata ou abóbora" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Puré de manzana <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 420</span></div><p class="tr" data-en="Apple purée" data-pt="Purê de maçã" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Verduras asadas <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 480</span></div><p class="tr" data-en="Roasted vegetables" data-pt="Legumes assados" hidden></p></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-postres" aria-labelledby="tab-postres" hidden>
+      <div class="cols">
+        <section class="grupo">
+          <h3>Postres</h3>
+          <ul>
+            <li class="item sg"><div class="fila"><h4>Ensalada de frutas <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 300</span></div><p class="tr" data-en="Fruit salad" data-pt="Salada de frutas" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Ensalada de frutas con helado <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Fruit salad with ice cream" data-pt="Salada de frutas com sorvete" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Flan <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 300</span></div><p class="tr" data-en="" data-pt="Pudim" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Flan con dulce <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Flan with dulce de leche" data-pt="Pudim com doce de leite" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Flan mixto <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Mixed flan" data-pt="Pudim misto" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Arroz con leche <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 300</span></div><p class="tr" data-en="Rice pudding" data-pt="Arroz-doce" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Martín Fierro <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Cheese with quince paste" data-pt="Queijo com marmelada" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Alfajor con helado</h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Alfajor with ice cream" data-pt="Alfajor com sorvete" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Chajá El Portón</h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Meringue and whipped cream, a typical dessert" data-pt="Merengue com chantili, sobremesa típica" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Bocha de helado</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Scoop of ice cream" data-pt="Bola de sorvete" hidden></p><p>Vainilla, chocolate, limón, frutilla</p></li>
+            <li class="item sg"><div class="fila"><h4>Frutillas con crema <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Strawberries with cream" data-pt="Morangos com creme" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Crumble de manzana con helado de crema</h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Apple crumble with vanilla ice cream" data-pt="Crumble de maçã com sorvete de creme" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Cheesecake con salsa de frutos rojos</h4><i></i><span class="pr">$ 550</span></div><p class="tr" data-en="Red berry cheesecake" data-pt="Cheesecake com calda de frutas vermelhas" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Cheesecake con salsa de maracuyá</h4><i></i><span class="pr">$ 550</span></div><p class="tr" data-en="Passion fruit cheesecake" data-pt="Cheesecake com calda de maracujá" hidden></p></li>
+            <li class="item sg"><div class="fila"><h4>Brownie con helado <span class="cel" role="img" aria-label="Apto para celíacos">SG</span></h4><i></i><span class="pr">$ 450</span></div><p class="tr" data-en="Brownie with ice cream" data-pt="Brownie com sorvete" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Agregado de crema o dulce de leche</h4><i></i><span class="pr">$ 50</span></div><p class="tr" data-en="Added whipped cream or dulce de leche" data-pt="Adicional de creme ou doce de leite" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Cafetería</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Café Lavazza</h4><i></i><span class="pr">$ 140</span></div><p class="tr" data-en="Lavazza coffee" data-pt="" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Cortado</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Coffee with a dash of milk" data-pt="Café com um pingo de leite" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Café con leche</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Coffee with milk" data-pt="Café com leite" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Café con crema</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Coffee with whipped cream" data-pt="Café com chantili" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Capuchino</h4><i></i><span class="pr">$ 190</span></div><p class="tr" data-en="Cappuccino" data-pt="Cappuccino" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Té</h4><i></i><span class="pr">$ 130</span></div><p class="tr" data-en="Tea" data-pt="Chá" hidden></p></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-bebidas" aria-labelledby="tab-bebidas" hidden>
+      <div class="cols">
+        <section class="grupo destacado">
+          <h3>Vino</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Vino El Portón, botella ¾</h4><i></i><span class="pr">$ 600</span></div><p class="tr" data-en="“El Portón” wine, bottle" data-pt="Vinho El Portón, garrafa" hidden></p><p>Edición especial Los Cerros de San Juan, Cabernet Franc o Tannat</p></li>
+            <li class="item"><div class="fila"><h4>Copa de vino El Portón</h4><i></i><span class="pr">$ 300</span></div><p class="tr" data-en="“El Portón” wine, glass" data-pt="Taça de vinho El Portón" hidden></p><p>Cabernet Franc o Tannat</p></li>
+            <li class="item"><div class="fila"><h4>Sangría con vino El Portón, 1 L</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="Red wine sangria" data-pt="Sangria de vinho tinto" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Clericó con vino blanco El Portón, 1 L</h4><i></i><span class="pr">$ 750</span></div><p class="tr" data-en="White wine punch" data-pt="Clericot de vinho branco" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Vermouth De Las Flores</h4><i></i><span class="pr">$ 220</span></div><p class="tr" data-en="Vermouth" data-pt="Vermute" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Copa de medio y medio</h4><i></i><span class="pr">$ 200</span></div><p class="tr" data-en="Glass of medio y medio" data-pt="Taça de medio y medio (vinho e espumante)" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Refrescos</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Coca-Cola, Coca Zero</h4><i></i><span class="pr">$ 150</span></div></li>
+            <li class="item"><div class="fila"><h4>Sprite, Sprite Zero</h4><i></i><span class="pr">$ 150</span></div></li>
+            <li class="item"><div class="fila"><h4>Fanta</h4><i></i><span class="pr">$ 150</span></div></li>
+            <li class="item"><div class="fila"><h4>Schweppes tónica o pomelo zero</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Tonic water or grapefruit" data-pt="Água tônica ou de toranja" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Agua saborizada</h4><i></i><span class="pr">$ 150</span></div><p class="tr" data-en="Flavoured water" data-pt="Água saborizada" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Agua mineral Salus</h4><i></i><span class="pr">$ 140</span></div><p class="tr" data-en="Sparkling water" data-pt="Água com gás" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Agua mineral sin gas Salus</h4><i></i><span class="pr">$ 140</span></div><p class="tr" data-en="Still mineral water" data-pt="Água sem gás" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Jugos</h3>
+          <div class="medidas"><span>½ L</span><span>1 L</span></div>
+          <ul>
+            <li class="item"><div class="fila"><h4>Limonada</h4><i></i><span class="pr">$ 220</span><span class="pr">$ 400</span></div><p class="tr" data-en="Lemonade" data-pt="Suco de limão" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Maracuyada</h4><i></i><span class="pr">$ 250</span><span class="pr">$ 450</span></div><p class="tr" data-en="Passion fruit juice" data-pt="Suco de maracujá" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Jugo de naranja</h4><i></i><span class="pr">$ 280</span><span class="pr">$ 480</span></div><p class="tr" data-en="Orange juice" data-pt="Suco de laranja" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Cerveza</h3>
+          <div class="medidas"><span>1 L</span><span>Porrón</span></div>
+          <ul>
+            <li class="item"><div class="fila"><h4>Patagonia</h4><i></i><span class="pr vacio" aria-label="no disponible">–</span><span class="pr">$ 250</span></div><p>Botella de 710 cc: $ 380</p></li>
+            <li class="item"><div class="fila"><h4>Pilsen</h4><i></i><span class="pr">$ 300</span><span class="pr">$ 220</span></div></li>
+            <li class="item"><div class="fila"><h4>Patricia</h4><i></i><span class="pr">$ 320</span><span class="pr">$ 220</span></div></li>
+            <li class="item"><div class="fila"><h4>Zillertal</h4><i></i><span class="pr">$ 330</span><span class="pr vacio" aria-label="no disponible">–</span></div></li>
+            <li class="item"><div class="fila"><h4>Stella Artois</h4><i></i><span class="pr">$ 350</span><span class="pr">$ 250</span></div></li>
+            <li class="item"><div class="fila"><h4>Corona</h4><i></i><span class="pr vacio" aria-label="no disponible">–</span><span class="pr">$ 250</span></div></li>
+            <li class="item"><div class="fila"><h4>Cerveza sin alcohol</h4><i></i><span class="pr">$ 300</span><span class="pr">$ 220</span></div><p class="tr" data-en="Alcohol-free beer" data-pt="Cerveja sem álcool" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Sidra artesanal Bruta, 500 ml</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Clásica</h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Classic" data-pt="" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Limón y jengibre</h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Lemon and ginger" data-pt="Limão e gengibre" hidden></p></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Tragos</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Fernet con cola</h4><i></i><span class="pr">$ 280</span></div><p class="tr" data-en="Fernet with cola" data-pt="Fernet com cola" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Campari con naranja</h4><i></i><span class="pr">$ 350</span></div><p class="tr" data-en="Campari with orange juice" data-pt="Campari com laranja" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Aperol Spritz</h4><i></i><span class="pr">$ 350</span></div></li>
+            <li class="item"><div class="fila"><h4>Tanqueray & Tonic</h4><i></i><span class="pr">$ 350</span></div></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Whisky</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Johnnie Walker Gold Label Reserve</h4><i></i><span class="pr">$ 450</span></div></li>
+            <li class="item"><div class="fila"><h4>Johnnie Walker Green Label</h4><i></i><span class="pr">$ 400</span></div></li>
+            <li class="item"><div class="fila"><h4>Johnnie Walker Black Label</h4><i></i><span class="pr">$ 250</span></div></li>
+            <li class="item"><div class="fila"><h4>Johnnie Walker Red Label</h4><i></i><span class="pr">$ 200</span></div></li>
+            <li class="item"><div class="fila"><h4>Buchanan’s</h4><i></i><span class="pr">$ 250</span></div></li>
+            <li class="item"><div class="fila"><h4>Grand Old Parr</h4><i></i><span class="pr">$ 250</span></div></li>
+            <li class="item"><div class="fila"><h4>White Horse</h4><i></i><span class="pr">$ 180</span></div></li>
+            <li class="item"><div class="fila"><h4>Vat 69</h4><i></i><span class="pr">$ 150</span></div></li>
+          </ul>
+        </section>
+        <section class="grupo">
+          <h3>Otras con alcohol</h3>
+          <ul>
+            <li class="item"><div class="fila"><h4>Baileys</h4><i></i><span class="pr">$ 280</span></div></li>
+            <li class="item"><div class="fila"><h4>Vodka Smirnoff No. 21</h4><i></i><span class="pr">$ 200</span></div></li>
+            <li class="item"><div class="fila"><h4>Cîroc Ultra Premium Vodka</h4><i></i><span class="pr">$ 250</span></div></li>
+            <li class="item"><div class="fila"><h4>Captain Morgan</h4><i></i><span class="pr">$ 200</span></div></li>
+            <li class="item"><div class="fila"><h4>Martini</h4><i></i><span class="pr">$ 200</span></div></li>
+            <li class="item"><div class="fila"><h4>Lemoncello</h4><i></i><span class="pr">$ 200</span></div><p class="tr" data-en="Limoncello" data-pt="" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Grappa</h4><i></i><span class="pr">$ 200</span></div></li>
+            <li class="item"><div class="fila"><h4>Licor de tannat</h4><i></i><span class="pr">$ 250</span></div><p class="tr" data-en="Tannat liqueur" data-pt="Licor de tannat (uva uruguaia)" hidden></p></li>
+            <li class="item"><div class="fila"><h4>Cognac</h4><i></i><span class="pr">$ 250</span></div><p class="tr" data-en="" data-pt="Conhaque" hidden></p></li>
+          </ul>
+        </section>
+      </div>
+      <p class="aviso">Prohibida la venta a menores de 18 años. El abuso en el consumo de alcohol es nocivo para la salud.</p>
+    </div>
+    </div>
+    <div class="pie">
+      <a class="btn" href="assets/carta-el-porton.pdf" target="_blank" rel="noopener">Ver la carta original (PDF)</a>
+      <p>Los precios pueden cambiar. Vale la carta del local.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s opiniones" id="opiniones">
+  <div class="wrap">
+    <div>
+      <div class="nota-g">4,5</div>
+      <p class="fuente">sobre 5 en Google, con más de 3.700 reseñas.<br><a href="https://www.google.com/maps?cid=15260521394824578745" target="_blank" rel="noopener">Leer todas</a></p>
+    </div>
+    <div>
+      <h2>Lo que dicen al salir</h2>
+      <ul>
+        <li><p>“Excelente!!! Todo delicioso!!! Lo recomiendo 100%. La atención súper buena.”</p><span>María Inés Del Yesso, en Google</span></li>
+        <li><p>“Una parrillada que nos recomendaron como la mejor. La verdad quedamos muy conformes, comida de calidad, excelente parrilla, menú diverso.”</p><span>Leticia Bonaglia, en Google</span></li>
+        <li><p>“Fuimos a cenar y estuvo muy bien todo. La carta se veía muy variada, pero la especialidad es la parrilla y minutas.”</p><span>Mariana Santos, en Google</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="s llegar" id="llegar">
+  <div class="wrap">
+    <h2>Cómo llegar</h2>
+    <div class="grid">
+      <div>
+        <p class="dir">General Flores 333<br>Colonia del Sacramento</p>
+        <div class="acciones">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parrillada+El+Port%C3%B3n%2C+Gral.+Flores+333%2C+Colonia+del+Sacramento" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn" href="https://waze.com/ul?ll=-34.4703631,-57.8476243&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+          <a class="btn" href="tel:+59845225318">4522 5318</a>
+        </div>
+        <table class="horas">
+          <tr><th scope="row">Martes a sábado</th><td>12:00 a 15:30<br>20:00 a 0:00</td></tr>
+          <tr><th scope="row">Domingo</th><td>12:00 a 15:30</td></tr>
+          <tr><th scope="row">Lunes</th><td>Cerrado</td></tr>
+          <tr><th scope="row">Reservas</th><td>No hacemos</td></tr>
+          <tr><th scope="row">Tarjetas</th><td>Visa, Mastercard,<br>American Express, Maestro</td></tr>
+          <tr><th scope="row">Wi-Fi</th><td>No tenemos</td></tr>
+        </table>
+      </div>
+      <iframe id="mapa" title="Mapa: Parrillada El Portón, General Flores 333" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Parrillada%20El%20Port%C3%B3n%2C%20Gral.%20Flores%20333%2C%20Colonia%20del%20Sacramento%2C%20Uruguay&amp;z=16&amp;hl=es&amp;output=embed"></iframe>
+    </div>
+    <div class="tramos">
+      <div><h3>Desde el puerto</h3><p>Unos 900 metros, 12 minutos a pie desde donde llega el barco de Buenos Aires.</p></div>
+      <div><h3>Desde la terminal de ómnibus</h3><p>Unos 700 metros, 9 minutos a pie.</p></div>
+      <div><h3>Desde el Barrio Histórico</h3><p>Unos 500 metros desde el Portón de Campo, la puerta de la vieja muralla. Son 6 minutos a pie.</p></div>
+    </div>
+    <div class="colonia">
+      <h3>Colonia del Sacramento</h3>
+      <div>
+        <p>Los portugueses fundaron la ciudad en 1680, frente a Buenos Aires, y durante un siglo pasó de mano en mano entre Portugal y España. Su Barrio Histórico es Patrimonio Mundial de la UNESCO desde 1995.</p>
+        <p>General Flores es la avenida principal: sale del casco antiguo y cruza el centro entre dos filas de plátanos. El Portón está ahí, a pocas cuadras de las calles de piedra. Buscá el toldo bordó.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/img/logo-blanco.svg" alt="Parrillada El Portón" width="206" height="68">
+    <span>General Flores 333, Colonia del Sacramento, Uruguay</span>
+    <span class="enlaces"><a href="https://www.instagram.com/parrilladaelporton/" target="_blank" rel="noopener">Instagram</a><a href="privacidad.html">Privacidad</a></span>
+  </div>
+  <div class="wrap creditos">
+    <span>© 2026 Parrillada El Portón</span>
+    <span>Sitio desarrollado por <a href="https://www.zajux.com" target="_blank" rel="noopener">ZAJUX</a></span>
+  </div>
+</footer>
+
+<script>
+  const $ = id => document.getElementById(id);
+
+  // Idiomas: cada renglón es [español, portugués, inglés]. Lo que no esté acá queda en español
+  const TEXTOS = [
+    ["Historia","História","Our story"],
+    ["La casa","A casa","The place"],
+    ["Carta","Cardápio","Menu"],
+    ["Opiniones","Avaliações","Reviews"],
+    ["Cómo llegar","Como chegar","Find us"],
+    ["El Portón, inicio","El Portón, início","El Portón, home"],
+    ["Principal","Principal","Main"],
+    ["Menú","Menu","Menu"],
+    ["La Parrillada de Colonia","A churrascaria de Colonia","Colonia’s own grill house"],
+    ["Desde el 14 de enero de 1984","Desde 14 de janeiro de 1984","Since January 14, 1984"],
+    ["Ver la carta","Ver o cardápio","See the menu"],
+    ["Martes a sábado","Terça a sábado","Tuesday to Saturday"],
+    ["12 a 15:30 y 20 a 0:00","12h às 15h30 e 20h à 0h","12 to 3:30 pm and 8 pm to midnight"],
+    ["Domingo","Domingo","Sunday"],
+    ["12 a 15:30","12h às 15h30","12 to 3:30 pm"],
+    ["No hacemos reservas","Não fazemos reservas","We don’t take reservations"],
+    ["Vení directo","É só chegar","Just walk in"],
+    ["El Negro y Ethel abrieron una parrilla","El Negro e Ethel abriram uma churrascaria","El Negro and Ethel opened a grill"],
+    ["Fue el 14 de enero de 1984, en Colonia del Sacramento. Más de cuarenta años después el fuego sigue prendido y la familia Martínez sigue atendiendo.","Foi em 14 de janeiro de 1984, em Colonia del Sacramento. Mais de quarenta anos depois, o fogo continua aceso e a família Martínez continua atendendo.","It was January 14, 1984, in Colonia del Sacramento. More than forty years later the fire is still burning and the Martínez family is still serving."],
+    ["Familia, amigos, fuego, recuerdos, trabajo, historias: lo que pasó en el medio está escrito en la frente de este dibujo. Es el que vas a ver en la carta, en las remeras del equipo y en la etiqueta del vino de la casa.","Família, amigos, fogo, lembranças, trabalho, histórias: o que aconteceu nesse tempo está escrito na testa deste desenho. Você vai vê-lo no cardápio, nas camisetas da equipe e no rótulo do vinho da casa.","Family, friends, fire, memories, work, stories: everything that happened in between is written across the forehead of this drawing. You’ll see it on the menu, on the staff’s T-shirts and on the label of the house wine."],
+    ["“Hoy somos mucho más que una parrilla. Somos familia. Somos amigos y somos muchas historias.”","“Hoje somos muito mais que uma churrascaria. Somos família. Somos amigos e somos muitas histórias.”","“Today we are much more than a grill. We are family. We are friends, and we are many stories.”"],
+    ["El Portón, al cumplir 41 años","El Portón, ao completar 41 anos","El Portón, on turning 41"],
+    ["Leña, brasas y una mesa afuera","Lenha, brasa e uma mesa ao ar livre","Firewood, embers and a table outside"],
+    ["La parrilla está a la vista, con la leña apilada abajo. Adentro hay salón, estufa y un mural de colores sobre la barra. Afuera, mesas bajo los plátanos de la avenida General Flores.","A churrasqueira fica à vista, com a lenha empilhada embaixo. Dentro há salão, lareira e um mural colorido sobre o balcão. Fora, mesas à sombra dos plátanos da avenida General Flores.","The grill is in plain sight, with the firewood stacked underneath. Inside there’s a dining room, a wood stove and a colorful mural above the bar. Outside, tables under the plane trees of General Flores avenue."],
+    ["La parrilla, a la vista de todos","A churrasqueira, à vista de todos","The grill, in plain sight"],
+    ["Asado de tira","Costela em tiras","Short ribs"],
+    ["Provolone El Portón","Provolone El Portón","El Portón provolone"],
+    ["Las mesas de afuera","As mesas ao ar livre","The tables outside"],
+    ["Vinos de Los Cerros de San Juan","Vinhos da Los Cerros de San Juan","Wines from Los Cerros de San Juan"],
+    ["El mural sobre la barra","O mural sobre o balcão","The mural above the bar"],
+    ["Salmón a la parrilla","Salmão na brasa","Grilled salmon"],
+    ["Siempre hay lugar para el postre","Sempre cabe uma sobremesa","There’s always room for dessert"],
+    ["La bandera, en dos cuadros","A bandeira, em dois quadros","The flag, in two paintings"],
+    ["La estufa, para el invierno","A lareira, para o inverno","The wood stove, for winter"],
+    ["La gente de El Portón","A gente do El Portón","The people of El Portón"],
+    ["42 años, todos en la foto","42 anos, todos na foto","42 years, everyone in the picture"],
+    ["El dibujo con el que la casa festejó su aniversario el 14 de enero de 2026.","O desenho com que a casa comemorou seu aniversário em 14 de janeiro de 2026.","The drawing the house made to celebrate its anniversary on January 14, 2026."],
+    ["Alberto, parrillero","Alberto, churrasqueiro","Alberto, grill master"],
+    ["Así lo saludó la casa en su cumpleaños.","Assim a casa lhe deu os parabéns no aniversário.","How the house wished him a happy birthday."],
+    ["La carta","O cardápio","The menu"],
+    ["Completa y con precios en pesos uruguayos. Los platos con","Completo e com preços em pesos uruguaios. Os pratos com","Complete, with prices in Uruguayan pesos. Dishes marked"],
+    ["SG","SG","GF"],
+    ["son aptos para celíacos.","são aptos para celíacos.","are suitable for celiacs."],
+    ["Apto para celíacos","Apto para celíacos","Suitable for celiacs"],
+    ["Secciones de la carta","Seções do cardápio","Menu sections"],
+    ["Solo aptos para celíacos","Só aptos para celíacos","Celiac-friendly only"],
+    ["Ver la carta original (PDF)","Ver o cardápio original (PDF)","See the original menu (PDF)"],
+    ["Los precios pueden cambiar. Vale la carta del local.","Os preços podem mudar. Vale o cardápio do restaurante.","Prices may change. The menu at the restaurant prevails."],
+    ["no disponible","não disponível","not available"],
+    ["La carta no marca opciones para celíacos en esta sección. Consultá en el local.","O cardápio não indica opções para celíacos nesta seção. Consulte no restaurante.","The menu doesn’t mark celiac-friendly options in this section. Please ask at the restaurant."],
+    ["Parrilla","Churrasco","Grill"],
+    ["Minutas y pastas","Pratos rápidos e massas","Daily dishes & pasta"],
+    ["Entradas y ensaladas","Entradas e saladas","Starters & salads"],
+    ["Postres y café","Sobremesas e café","Desserts & coffee"],
+    ["Bebidas","Bebidas","Drinks"],
+    ["Entradas a la parrilla","Entradas na brasa","Grill starters"],
+    ["½ porción","½ porção","½ portion"],
+    ["Carne vacuna","Carne bovina","Beef"],
+    ["Para dos","Para dois","For two"],
+    ["Cordero, 400 g","Cordeiro, 400 g","Lamb, 400 g"],
+    ["Pollo","Frango","Chicken"],
+    ["Cerdo","Porco","Pork"],
+    ["Pescado, 350 g","Peixe, 350 g","Fish, 350 g"],
+    ["Salsas para carnes","Molhos para carnes","Meat sauces"],
+    ["Minutas","Pratos rápidos","Daily dishes"],
+    ["Pastas","Massas","Pasta"],
+    ["Otras salsas","Outros molhos","Other sauces"],
+    ["Menú infantil","Menu infantil","Children’s menu"],
+    ["Entradas","Entradas","Starters"],
+    ["Ensaladas","Saladas","Salads"],
+    ["Acompañamientos","Acompanhamentos","Side dishes"],
+    ["Postres","Sobremesas","Desserts"],
+    ["Cafetería","Cafeteria","Coffee"],
+    ["Vino","Vinho","Wine"],
+    ["Refrescos","Refrigerantes","Soft drinks"],
+    ["Jugos","Sucos","Juices"],
+    ["Cerveza","Cerveja","Beer"],
+    ["Porrón","Long neck","Small bottle"],
+    ["Sidra artesanal Bruta, 500 ml","Sidra artesanal Bruta, 500 ml","Bruta artisan cider, 500 ml"],
+    ["Tragos","Coquetéis","Cocktails"],
+    ["Whisky","Uísque","Whisky"],
+    ["Otras con alcohol","Outras com álcool","Spirits"],
+    ["Guarniciones incluidas: papas fritas, papas rústicas, puré, puré de calabaza, rusa, papa al natural, arroz o ensalada mixta. El Portón recomienda comer las carnes jugosas o a punto para poder disfrutarlas.","Acompanhamentos incluídos: batata frita, batata rústica, purê, purê de abóbora, salada russa, batata cozida, arroz ou salada mista. O El Portón recomenda comer as carnes malpassadas ou ao ponto para aproveitá-las.","Side dishes included: French fries, potato wedges, mashed potato, mashed pumpkin, “rusa” salad, boiled potato, rice or mixed salad. El Portón recommends having your meat juicy or medium to really enjoy it."],
+    ["Ñoquis todos los 29 de cada mes. Incluyen salsa fileto, de tomate, tuco de carne o salsa blanca.","Nhoque todo dia 29. Incluem molho fileto, de tomate, à bolonhesa ou branco.","Gnocchi on the 29th of every month. Includes fileto, tomato, meat or white sauce."],
+    ["Prohibida la venta a menores de 18 años. El abuso en el consumo de alcohol es nocivo para la salud.","Proibida a venda a menores de 18 anos. O consumo excessivo de álcool faz mal à saúde.","No sales to anyone under 18. Excessive alcohol consumption is harmful to your health."],
+    ["Rúcula, cherry, aceitunas","Rúcula, tomate-cereja, azeitonas","Arugula, cherry tomato, olives"],
+    ["Chorizo, morcilla, secreto ibérico, asado, pamplona de pollo, frita o mixta","Linguiça, morcela, secreto ibérico, costela, pamplona de frango, batata frita ou salada mista","Sausage, blood sausage, pork flank, short ribs, chicken pamplona, French fries or mixed salad"],
+    ["Churrasco vacuno, panceta, jamón, muzzarella, mayonesa, lechuga, tomate y huevo duro","Bife, bacon, presunto, mussarela, maionese, alface, tomate e ovo cozido","Beef steak, bacon, ham, mozzarella, mayonnaise, lettuce, tomato and hard-boiled egg"],
+    ["Churrasco vacuno, panceta, mozzarella, huevo frito, papas fritas, rusa, lechuga, tomate, jamón y aceitunas","Bife, bacon, mussarela, ovo frito, batata frita, salada russa, alface, tomate, presunto e azeitonas","Beef steak, bacon, mozzarella, fried egg, French fries, “rusa” salad, lettuce, tomato, ham and olives"],
+    ["Mozzarella, tomate, aceitunas, albahaca","Mussarela, tomate, azeitonas, manjericão","Mozzarella, tomato, olives, basil"],
+    ["Mozzarella, tomate, olivas, albahaca","Mussarela, tomate, azeitonas, manjericão","Mozzarella, tomato, olives, basil"],
+    ["Parmesano, cherry, jamón crudo, hojas verdes","Parmesão, tomate-cereja, presunto cru, folhas verdes","Parmesan, cherry tomato, prosciutto, green leaves"],
+    ["Lechuga, tomate, zanahoria, cebolla, remolacha, repollo, pepino, huevo","Alface, tomate, cenoura, cebola, beterraba, repolho, pepino, ovo","Lettuce, tomato, carrot, onion, beet, cabbage, cucumber, egg"],
+    ["Lechuga, tomate, cebolla, arroz, papa, huevo, remolacha, zanahoria, repollo, pepino","Alface, tomate, cebola, arroz, batata, ovo, beterraba, cenoura, repolho, pepino","Lettuce, tomato, onion, rice, potato, egg, beet, carrot, cabbage, cucumber"],
+    ["Pollo, palmitos, lechuga, tomate, morrón, mayonesa","Frango, palmito, alface, tomate, pimentão, maionese","Chicken, hearts of palm, lettuce, tomato, sweet pepper, mayonnaise"],
+    ["Hojas verdes, tomates cherry, huevo, lomitos de atún, aceitunas","Folhas verdes, tomate-cereja, ovo, atum, azeitonas","Green leaves, cherry tomato, egg, tuna, olives"],
+    ["Vegetales asados, hojas verdes, cherry, queso azul y frutos secos","Legumes assados, folhas verdes, tomate-cereja, gorgonzola e nozes","Roasted vegetables, green leaves, cherry tomato, blue cheese and nuts"],
+    ["Vainilla, chocolate, limón, frutilla","Baunilha, chocolate, limão, morango","Vanilla, chocolate, lemon, strawberry"],
+    ["Edición especial Los Cerros de San Juan, Cabernet Franc o Tannat","Edição especial Los Cerros de San Juan, Cabernet Franc ou Tannat","Los Cerros de San Juan special edition, Cabernet Franc or Tannat"],
+    ["Cabernet Franc o Tannat","Cabernet Franc ou Tannat","Cabernet Franc or Tannat"],
+    ["Botella de 710 cc: $ 380","Garrafa de 710 ml: $ 380","710 ml bottle: $ 380"],
+    ["4,5","4,5","4.5"],
+    ["sobre 5 en Google, con más de 3.700 reseñas.","de 5 no Google, com mais de 3.700 avaliações.","out of 5 on Google, with more than 3,700 reviews."],
+    ["Leer todas","Ler todas","Read them all"],
+    ["Lo que dicen al salir","O que dizem ao sair","What people say on the way out"],
+    ["“Excelente!!! Todo delicioso!!! Lo recomiendo 100%. La atención súper buena.”","“Excelente!!! Tudo delicioso!!! Recomendo 100%. O atendimento é ótimo.”","“Excellent!!! Everything was delicious!!! I recommend it 100%. Really great service.”"],
+    ["María Inés Del Yesso, en Google","María Inés Del Yesso, no Google (traduzido do espanhol)","María Inés Del Yesso, on Google (translated from Spanish)"],
+    ["“Una parrillada que nos recomendaron como la mejor. La verdad quedamos muy conformes, comida de calidad, excelente parrilla, menú diverso.”","“Uma churrascaria que nos recomendaram como a melhor. Ficamos muito satisfeitos: comida de qualidade, excelente churrasco, cardápio variado.”","“A grill house that was recommended to us as the best. We were really pleased: quality food, excellent grill, varied menu.”"],
+    ["Leticia Bonaglia, en Google","Leticia Bonaglia, no Google (traduzido do espanhol)","Leticia Bonaglia, on Google (translated from Spanish)"],
+    ["“Fuimos a cenar y estuvo muy bien todo. La carta se veía muy variada, pero la especialidad es la parrilla y minutas.”","“Fomos jantar e estava tudo muito bom. O cardápio parecia bem variado, mas a especialidade é o churrasco e os pratos rápidos.”","“We went for dinner and everything was very good. The menu looked very varied, but the specialty is the grill and the daily dishes.”"],
+    ["Mariana Santos, en Google","Mariana Santos, no Google (traduzido do espanhol)","Mariana Santos, on Google (translated from Spanish)"],
+    ["12:00 a 15:30","12h às 15h30","12 to 3:30 pm"],
+    ["20:00 a 0:00","20h à 0h","8 pm to midnight"],
+    ["Lunes","Segunda","Monday"],
+    ["Cerrado","Fechado","Closed"],
+    ["Reservas","Reservas","Reservations"],
+    ["No hacemos","Não fazemos","Not taken"],
+    ["Tarjetas","Cartões","Cards"],
+    ["No tenemos","Não temos","Not available"],
+    ["Mapa: Parrillada El Portón, General Flores 333","Mapa: Parrillada El Portón, General Flores 333","Map: Parrillada El Portón, General Flores 333"],
+    ["Desde el puerto","Do porto","From the ferry port"],
+    ["Unos 900 metros, 12 minutos a pie desde donde llega el barco de Buenos Aires.","Uns 900 metros, 12 minutos a pé de onde chega o barco de Buenos Aires.","About 900 meters (0.6 miles), a 12-minute walk from where the Buenos Aires ferry arrives."],
+    ["Desde la terminal de ómnibus","Da rodoviária","From the bus terminal"],
+    ["Unos 700 metros, 9 minutos a pie.","Uns 700 metros, 9 minutos a pé.","About 700 meters (0.4 miles), a 9-minute walk."],
+    ["Desde el Barrio Histórico","Do Bairro Histórico","From the Historic Quarter"],
+    ["Unos 500 metros desde el Portón de Campo, la puerta de la vieja muralla. Son 6 minutos a pie.","Uns 500 metros do Portón de Campo, a porta da antiga muralha. São 6 minutos a pé.","About 500 meters (0.3 miles) from the Portón de Campo, the gate of the old city wall. It’s a 6-minute walk."],
+    ["Los portugueses fundaron la ciudad en 1680, frente a Buenos Aires, y durante un siglo pasó de mano en mano entre Portugal y España. Su Barrio Histórico es Patrimonio Mundial de la UNESCO desde 1995.","Os portugueses fundaram a cidade em 1680, em frente a Buenos Aires, e durante um século ela passou de mão em mão entre Portugal e Espanha. Seu Bairro Histórico é Patrimônio Mundial da UNESCO desde 1995.","The Portuguese founded the city in 1680, across the river from Buenos Aires, and for a century it passed back and forth between Portugal and Spain. Its Historic Quarter has been a UNESCO World Heritage Site since 1995."],
+    ["General Flores es la avenida principal: sale del casco antiguo y cruza el centro entre dos filas de plátanos. El Portón está ahí, a pocas cuadras de las calles de piedra. Buscá el toldo bordó.","General Flores é a avenida principal: sai do centro antigo e cruza a cidade entre duas fileiras de plátanos. O El Portón fica ali, a poucas quadras das ruas de pedra. Procure o toldo bordô.","General Flores is the main avenue: it leaves the old town and runs through the center between two rows of plane trees. El Portón is right there, a few blocks from the cobblestone streets. Look for the burgundy awning."],
+    ["Privacidad","Privacidade (em espanhol)","Privacy (in Spanish)"],
+    ["Sitio desarrollado por","Site desenvolvido por","Site by"],
+    ["Dibujo emblema de El Portón: una cara con la frente llena de palabras escritas a mano, como familia, amigos, fuego, recuerdos, trabajo e historias","Desenho símbolo do El Portón: um rosto com a testa cheia de palavras escritas à mão, como família, amigos, fogo, lembranças, trabalho e histórias","El Portón’s emblem: a face whose forehead is filled with handwritten words such as family, friends, fire, memories, work and stories"],
+    ["El parrillero sirve un plato frente a la parrilla a leña","O churrasqueiro serve um prato em frente à churrasqueira a lenha","The grill master serves a plate in front of the wood-fired grill"],
+    ["Asado de tira en un plato con puré","Costela em tiras num prato com purê","Short ribs on a plate with mashed potato"],
+    ["Provolone con cherry y aceitunas en sartén de hierro","Provolone com tomate-cereja e azeitonas em frigideira de ferro","Provolone with cherry tomatoes and olives in an iron skillet"],
+    ["Mesas al aire libre bajo la pérgola, junto a un plátano","Mesas ao ar livre sob a pérgola, ao lado de um plátano","Outdoor tables under the pergola, beside a plane tree"],
+    ["Una botella de vino en manos de un mozo con la remera de El Portón","Garrafa de vinho nas mãos de um garçom com a camiseta do El Portón","A bottle of wine held by a waiter in an El Portón T-shirt"],
+    ["Mural en arco con franjas de colores y dibujos sobre la barra","Mural em arco com faixas coloridas e desenhos sobre o balcão","Arched mural with colorful bands and drawings above the bar"],
+    ["Salmón a la parrilla con limón y una copa de vino","Salmão na brasa com limão e uma taça de vinho","Grilled salmon with lemon and a glass of wine"],
+    ["Postre con dulce de leche y un enrejado de caramelo","Sobremesa com doce de leite e uma treliça de caramelo","Dessert with dulce de leche and a caramel lattice"],
+    ["Dos cuadros que juntos forman una bandera uruguaya","Dois quadros que juntos formam uma bandeira uruguaia","Two paintings that together form a Uruguayan flag"],
+    ["Estufa a leña encendida en el salón","Lareira a lenha acesa no salão","Wood stove burning in the dining room"],
+    ["Dibujo a tinta de toda la familia de El Portón junto a un 42 gigante, una botella de vino y una copa. Dice: años de familia, fuego y encuentros","Desenho a tinta de toda a família do El Portón junto a um 42 gigante, uma garrafa de vinho e uma taça. Diz: anos de família, fogo e encontros","Ink drawing of the whole El Portón family beside a giant 42, a bottle of wine and a glass. It reads: years of family, fire and gatherings"],
+    ["Dibujo a tinta de Alberto, de gorro y delantal, con pinche y cuchillo cruzados","Desenho a tinta de Alberto, de gorro e avental, com garfo e faca cruzados","Ink drawing of Alberto in cap and apron, with carving fork and knife crossed"]
+  ];
+  const COL = { es: 0, pt: 1, en: 2 };
+  const DICC = new Map(TEXTOS.map(f => [f[0], f]));
+  let idioma = 'es';
+  const t = (...f) => f[COL[idioma]];
+
+  // Video de inicio: carga solo la versión que corresponde a la pantalla
+  const video = $('video'), pausa = $('pausa');
+  const vertical = matchMedia('(max-aspect-ratio: 1/1)');
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rotulo = () => { pausa.classList.toggle('quieto', video.paused); pausa.setAttribute('aria-label', video.paused ? t('Reproducir video', 'Reproduzir vídeo', 'Play video') : t('Pausar video', 'Pausar vídeo', 'Pause video')); };
+  const cargar = () => {
+    const s = vertical.matches ? '-movil' : '';
+    video.poster = 'assets/video/poster' + s + '.webp';
+    video.src = 'assets/video/presentacion' + s + '.mp4';
+    if (!quieto) video.play().catch(() => {});
+  };
+  video.onplay = video.onpause = rotulo;
+  vertical.addEventListener('change', cargar); cargar(); rotulo();
+  pausa.onclick = () => video.paused ? video.play() : video.pause();
+
+  // Navegación
+  const nav = $('nav'), burger = $('burger');
+  const alBajar = () => nav.classList.toggle('fija', scrollY > innerHeight * .6);
+  addEventListener('scroll', alBajar, { passive: true }); alBajar();
+  const menu = abrir => { nav.classList.toggle('abierta', abrir); burger.setAttribute('aria-expanded', abrir); document.body.style.overflow = abrir ? 'hidden' : ''; };
+  burger.onclick = () => menu(!nav.classList.contains('abierta'));
+  $('menu').onclick = e => { if (e.target.closest('a')) menu(false); };
+  addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
+  matchMedia('(min-width: 901px)').addEventListener('change', () => menu(false));
+
+  // ¿Está abierto ahora? Siempre con la hora de Uruguay. Turnos en minutos desde las 0:00
+  const MEDIODIA = [720, 930], NOCHE = [1200, 1440];
+  const TURNOS = [[MEDIODIA], [], [MEDIODIA, NOCHE], [MEDIODIA, NOCHE], [MEDIODIA, NOCHE], [MEDIODIA, NOCHE], [MEDIODIA, NOCHE]]; // domingo a sábado
+  const DIAS = {
+    es: ['el domingo', 'el lunes', 'el martes', 'el miércoles', 'el jueves', 'el viernes', 'el sábado'],
+    pt: ['no domingo', 'na segunda', 'na terça', 'na quarta', 'na quinta', 'na sexta', 'no sábado'],
+    en: ['on Sunday', 'on Monday', 'on Tuesday', 'on Wednesday', 'on Thursday', 'on Friday', 'on Saturday']
+  };
+  const hora = m => {
+    const h = Math.floor(m / 60) % 24, mm = String(m % 60).padStart(2, '0');
+    return t('las ' + h + ':' + mm, (h ? 'às ' : 'à ') + h + 'h' + (m % 60 ? mm : ''), h === 0 ? 'midnight' : h === 12 ? 'noon' : h % 12 + (m % 60 ? ':' + mm : '') + (h < 12 ? ' am' : ' pm'));
+  };
+  const calcular = (hoy, min) => {
+    const ya = TURNOS[hoy].find(([a, b]) => min >= a && min < b);
+    if (ya) return [true, t('Hasta ', 'Até ', 'Until ') + hora(ya[1])];
+    for (let i = 0; i < 8; i++) {
+      const d = (hoy + i) % 7, turno = TURNOS[d].find(([a]) => i > 0 || a > min);
+      if (turno) return [false, t('Abrimos ', 'Abrimos ', 'We open ') + (i === 0 ? t('hoy', 'hoje', 'today') : i === 1 ? t('mañana', 'amanhã', 'tomorrow') : DIAS[idioma][d]) + t(' a ', ' ', ' at ') + hora(turno[0])];
+    }
+  };
+  const estado = () => {
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Montevideo', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+    const [abierto, detalle] = calcular(['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(p.weekday), +p.hour * 60 + +p.minute);
+    $('estado').className = abierto ? 'abierto' : '';
+    $('estado').innerHTML = '<strong><span class="luz"></span>' + (abierto ? t('Abierto ahora', 'Aberto agora', 'Open now') : t('Cerrado ahora', 'Fechado agora', 'Closed now')) + '</strong>' + detalle;
+  };
+  estado(); setInterval(estado, 60000);
+
+  // Carta: pestañas (también con flechas del teclado) y filtro para celíacos
+  const tabs = [...document.querySelectorAll('[role=tab]')], paneles = $('paneles'), barra = document.querySelector('.barra');
+  const alInicio = () => {
+    const tope = paneles.getBoundingClientRect().top - 68 - barra.offsetHeight;
+    if (tope < 0) scrollTo({ top: scrollY + tope, behavior: 'instant' });
+  };
+  const elegir = (t, foco) => {
+    tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; $(x.getAttribute('aria-controls')).hidden = !on; });
+    const fila = t.parentElement; fila.scrollTo({ left: t.offsetLeft - fila.offsetLeft - 20, behavior: 'smooth' });
+    if (foco) t.focus({ preventScroll: true });
+    alInicio();
+  };
+  tabs.forEach((t, i) => {
+    t.onclick = () => elegir(t);
+    t.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); elegir(tabs[(i + d + tabs.length) % tabs.length], true); } };
+  });
+  document.querySelectorAll('.panel').forEach(p => {
+    p.insertAdjacentHTML('beforeend', '<p class="sin-sg">La carta no marca opciones para celíacos en esta sección. Consultá en el local.</p>');
+    p.classList.toggle('sin', !p.querySelector('.sg'));
+  });
+  $('sg').onchange = e => {
+    paneles.classList.toggle('solo-sg', e.target.checked);
+    document.querySelectorAll('.grupo').forEach(g => g.classList.toggle('vacia', e.target.checked && !g.querySelector('.sg')));
+    alInicio();
+  };
+
+  // Selector de idioma: guarda los textos en español y los reemplaza por la traducción
+  const piezas = [];
+  const limpio = s => s.replace(/\s+/g, ' ').trim();
+  const anotar = (s, poner) => { const f = DICC.get(limpio(s)); if (f) piezas.push([f, poner]); };
+  const rec = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n; (n = rec.nextNode());) {
+    if (n.parentElement.closest('script, #estado, #langs') || n.parentElement.tagName === 'H4') continue;
+    const [, a, b] = n.data.match(/^(\s*)[^]*?(\s*)$/), nodo = n;
+    anotar(n.data, v => { nodo.data = a + v + b; });
+  }
+  document.querySelectorAll('[alt], [aria-label], iframe[title]').forEach(e => ['alt', 'aria-label', 'title'].forEach(k => {
+    if (e.hasAttribute(k) && !e.closest('#langs')) anotar(e.getAttribute(k), v => e.setAttribute(k, v));
+  }));
+  const CABEZA = {
+    es: [document.title, document.querySelector('meta[name=description]').content],
+    pt: ['El Portón · A churrascaria de Colonia desde 1984', 'Parrillada El Portón, General Flores 333, Colonia del Sacramento, Uruguai. Churrasco na lenha, chivitos e vinhos desde 1984. Cardápio com preços, horários e como chegar.'],
+    en: ['El Portón · Colonia’s grill house since 1984', 'Parrillada El Portón, General Flores 333, Colonia del Sacramento, Uruguay. Wood-fired grill, chivitos and wine since 1984. Menu with prices, opening hours and directions.']
+  };
+  const ponerIdioma = l => {
+    idioma = l in COL ? l : 'es';
+    document.documentElement.lang = idioma === 'pt' ? 'pt-BR' : idioma;
+    [document.title, document.querySelector('meta[name=description]').content] = CABEZA[idioma];
+    piezas.forEach(([f, poner]) => poner(f[COL[idioma]]));
+    document.querySelectorAll('.item .tr').forEach(p => { const v = p.dataset[idioma] || ''; p.textContent = v; p.hidden = !v; });
+    document.querySelectorAll('#langs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === idioma));
+    const mapa = $('mapa'), src = mapa.src.replace(/hl=[\w-]+/, 'hl=' + (idioma === 'pt' ? 'pt-BR' : idioma));
+    if (mapa.src !== src) mapa.src = src;
+    rotulo(); estado();
+  };
+  // Orden: ?lang= en la dirección, lo elegido antes, el idioma del navegador, español
+  let previo = null;
+  try { previo = localStorage.getItem('elporton-idioma'); } catch (e) {}
+  ponerIdioma(new URLSearchParams(location.search).get('lang') || previo || navigator.language.slice(0, 2));
+  $('langs').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    ponerIdioma(b.dataset.lang);
+    try { localStorage.setItem('elporton-idioma', idioma); } catch (e) {}
+  };
+</script>
+</body>
+</html>
